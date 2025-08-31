@@ -1,0 +1,10 @@
+openapi: 3.0.1
+info:
+  title: myotheradge
+  x-cortex-tag: myotheradge
+  x-cortex-git:
+    github:
+      repository: cremerica/myotheradge
+  x-cortex-custom-metadata:
+    cortex-template-version: 0.1
+    cortex-generated-timestamp: 2025-08-31T21:15:51.325761432
